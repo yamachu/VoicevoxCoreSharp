@@ -29,7 +29,7 @@ namespace VoicevoxCoreSharp.Core.Enum
         /// </summary>
         RESULT_INIT_INFERENCE_RUNTIME_ERROR = 29,
         /// <summary>
-        /// スタイルIDに対するスタイルが見つからなかった
+        /// スタイルIDに対するスタイルが見つからなかった、または機能が不足している
         /// </summary>
         RESULT_STYLE_NOT_FOUND_ERROR = 6,
         /// <summary>

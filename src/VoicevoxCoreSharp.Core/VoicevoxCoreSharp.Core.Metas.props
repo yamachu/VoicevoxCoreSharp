@@ -2,6 +2,6 @@
     <PropertyGroup>
         <!-- ref: binding/voicevox_core/crates/voicevox_core/onnxruntime-recommended-version.txt -->
         <VoicevoxOnnxRuntimeVersion>1.23.2</VoicevoxOnnxRuntimeVersion>
-        <VoicevoxCoreCommitHash>8b5d850fd8b2bd9f52ccefa882be12ebaf400552</VoicevoxCoreCommitHash>
+        <VoicevoxCoreCommitHash>074598b3e1f3840e66845c3b86342633605a782a</VoicevoxCoreCommitHash>
     </PropertyGroup>
 </Project>
