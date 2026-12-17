@@ -762,12 +762,17 @@ namespace VoicevoxCoreSharp.Core.Native
         internal static extern VoicevoxResultCode voicevox_synthesizer_load_voice_model(VoicevoxSynthesizer* synthesizer, VoicevoxVoiceModelFile* model, VoicevoxLoadVoiceModelOptions options);
 
         /// <summary>
-        ///  音声モデルの読み込みを解除する。
+        ///  指定された音声モデルを ::VoicevoxSynthesizer から取り除く。
+        ///
+        ///  音声モデルを取り除くことでメモリが解放される。ただし以下の条件を満たす場合、満たさなくなるまでメモリは解放されない。
+        ///
+        ///  - 指定された音声モデルを使った処理が実行中。
         ///
         ///  @param [in] synthesizer 音声シンセサイザ
         ///  @param [in] model_id 音声モデルID
         ///
-        ///  @returns 結果コード
+        ///  @returns 結果コード。エラーは
+        ///           \ref VOICEVOX_RESULT_MODEL_NOT_FOUND_ERROR
         ///
         ///  \safety{
         ///  - `model_id`は&lt;a href="#voicevox-core-safety"&gt;読み込みについて有効&lt;/a&gt;でなければならない。
